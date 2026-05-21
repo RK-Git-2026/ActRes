@@ -246,6 +246,39 @@
     .referral-text h4 { font-size: 0.95rem; font-weight: 700; color: var(--red); margin-bottom: 0.35rem; }
     .referral-text p { font-size: 0.85rem; color: var(--text-2); line-height: 1.6; }
 
+    /* ── TESTIMONIALS ── */
+    .testimonials-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; margin-top: 2rem;
+    }
+    @media (max-width: 640px) { .testimonials-grid { grid-template-columns: 1fr; } }
+    .testimonial-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1.8rem; position: relative;
+    }
+    .testimonial-card::before {
+      content: '\201C'; font-family: 'Playfair Display', serif;
+      font-size: 4rem; line-height: 1; color: var(--red); opacity: 0.18;
+      position: absolute; top: 0.8rem; left: 1.4rem;
+    }
+    .testimonial-quote {
+      font-size: 0.93rem; line-height: 1.75; color: var(--text);
+      font-style: italic; margin-bottom: 1.2rem; padding-top: 1.2rem;
+    }
+    .testimonial-meta { display: flex; align-items: center; gap: 0.85rem; }
+    .testimonial-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--red); color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem; font-weight: 700; flex-shrink: 0;
+    }
+    .testimonial-name { font-size: 0.88rem; font-weight: 700; color: var(--text); }
+    .testimonial-role { font-size: 0.78rem; color: var(--text-3); margin-top: 1px; }
+    .testimonial-source {
+      display: inline-block; margin-top: 0.5rem;
+      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.05em;
+      text-transform: uppercase; color: var(--red); opacity: 0.7;
+    }
+
     /* ── PATHWAY / WHAT YOU'LL PRODUCE ── */
     .pathway-steps { margin: 2rem 0; display: flex; flex-direction: column; gap: 0; }
     .p-step { display: flex; gap: 1.4rem; position: relative; }
@@ -516,10 +549,10 @@
             <li>Live proposal review with expert feedback</li>
             <li>Design &amp; Readiness Certificate</li>
           </ul>
-          <a href="#" class="lc-btn lc-btn-solid">Register — Level 2 · $400</a>
+          <a href="#" class="lc-btn lc-btn-solid">Register — Level 1 + 2 · $450</a>
           <div class="lc-bundle">
-            <div class="lc-bundle-label">Or start from the beginning</div>
-            <a href="#" class="lc-bundle-btn">Level 1 + Level 2 <span class="lc-bundle-price">$450</span></a>
+            <div class="lc-bundle-label">Or join Level 2 only</div>
+            <a href="#" class="lc-bundle-btn">Level 2 only <span class="lc-bundle-price">$400</span></a>
           </div>
         </div>
       </div>
@@ -543,11 +576,13 @@
             <li>Complete, publication-ready research report</li>
             <li>Pre/post evidence of student impact</li>
             <li>ITU Action Research Fellowship Certificate</li>
+            <li>6 Credit Hours · ITU Micro-Credential <sup style="color:var(--red);font-weight:700;">★</sup></li>
           </ul>
-          <a href="#" class="lc-btn lc-btn-outline">Register — Level 3 · $800</a>
+          <p style="font-size:0.74rem;color:var(--text-3);line-height:1.5;margin-bottom:1.2rem;"><sup style="color:var(--red);font-weight:700;">★</sup> These 6 credit hours are creditable towards the ITU Master of Education (M.Ed.) programme.</p>
+          <a href="#" class="lc-btn lc-btn-solid">Full Pathway — Level 1 + 2 + 3 · $1,150</a>
           <div class="lc-bundle">
-            <div class="lc-bundle-label">Or do the full pathway</div>
-            <a href="#" class="lc-bundle-btn">Level 1 + Level 2 + Level 3 <span class="lc-bundle-price">$1,150</span></a>
+            <div class="lc-bundle-label">Or join Level 3 only</div>
+            <a href="#" class="lc-bundle-btn">Level 3 only <span class="lc-bundle-price">$800</span></a>
           </div>
         </div>
       </div>
@@ -577,50 +612,64 @@
         <tr>
           <td><strong>Level 1</strong> — Foundations Workshop</td>
           <td>Cohort 1</td>
-          <td>15 June 2026</td>
-          <td>2 live sessions online</td>
+          <td>10 &amp; 12 Jun 2026</td>
+          <td>2 x 3-hr live sessions online</td>
           <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">18 spots left</span></td>
         </tr>
         <tr>
           <td><strong>Level 1</strong> — Foundations Workshop</td>
           <td>Cohort 2</td>
-          <td>15 July 2026</td>
-          <td>2 live sessions online</td>
+          <td>14 &amp; 16 Jul 2026</td>
+          <td>2 x 3-hr live sessions online</td>
           <td><span class="cohort-tag cohort-tag-open">Open</span></td>
         </tr>
         <tr>
           <td><strong>Level 1</strong> — Foundations Workshop</td>
           <td>Cohort 3</td>
-          <td>15 August 2026</td>
-          <td>2 live sessions online</td>
+          <td>11 &amp; 13 Aug 2026</td>
+          <td>2 x 3-hr live sessions online</td>
           <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
         </tr>
         <tr>
           <td><strong>Level 2</strong> — Design &amp; Readiness Certificate</td>
           <td>Cohort 1</td>
-          <td>15 June 2026</td>
-          <td>Self-paced + 5 hrs live</td>
+          <td>22 Jun 2026</td>
+          <td>Self-paced + 5 hrs live · 2 months</td>
           <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">12 spots left</span></td>
         </tr>
         <tr>
           <td><strong>Level 2</strong> — Design &amp; Readiness Certificate</td>
           <td>Cohort 2</td>
-          <td>15 September 2026</td>
-          <td>Self-paced + 5 hrs live</td>
+          <td>27 Jul 2026</td>
+          <td>Self-paced + 5 hrs live · 2 months</td>
+          <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 2</strong> — Design &amp; Readiness Certificate</td>
+          <td>Cohort 3</td>
+          <td>24 Aug 2026</td>
+          <td>Self-paced + 5 hrs live · 2 months</td>
           <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
         </tr>
         <tr>
           <td><strong>Level 3</strong> — Action Research Fellowship</td>
           <td>Cohort 1</td>
-          <td>15 June 2026</td>
-          <td>6 months, mentored</td>
+          <td>1 Oct 2026</td>
+          <td>Mentored · 6 months</td>
           <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">8 spots left</span></td>
         </tr>
         <tr>
           <td><strong>Level 3</strong> — Action Research Fellowship</td>
           <td>Cohort 2</td>
-          <td>15 January 2027</td>
-          <td>6 months, mentored</td>
+          <td>1 Jan 2027</td>
+          <td>Mentored · 6 months</td>
+          <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 3</strong> — Action Research Fellowship</td>
+          <td>Cohort 3</td>
+          <td>1 Apr 2027</td>
+          <td>Mentored · 6 months</td>
           <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
         </tr>
       </tbody>
@@ -688,13 +737,49 @@
         <div class="report-row"><span class="report-row-name">Reflections &amp; Implications for Practice</span><span class="report-row-tag">~400 words</span></div>
         <div class="report-row"><span class="report-row-name">Pre/Post Student Impact Evidence</span><span class="report-row-tag">Appendix</span></div>
       </div>
-      <a href="#" class="report-download">
+      <a href="./Action Research Fellowship - Sample Report.docx" class="report-download" download>
         <div class="report-dl-icon">📄</div>
         <div class="report-dl-text">
           <strong>Download a Sample Research Report</strong>
-          <span>From an ITU M.Ed. student · PDF · Free to view</span>
+          <span>From an ITU M.Ed. student · Word Doc · Free to view</span>
         </div>
       </a>
+    </div>
+  </div>
+</section>
+<hr class="sec-rule" />
+
+<!-- ══ TESTIMONIALS ══════════════════════════════════════════════════════════ -->
+<section class="page-section" style="background:var(--white);">
+  <div class="col">
+    <p class="sec-eyebrow">From ITU Masters Researchers</p>
+    <h2 class="sec-h2">Teachers who've done this work.</h2>
+    <p class="sec-lead">The fellowship draws on the same action research methodology ITU's M.Ed. graduates have practised. Here's what the process felt like from the inside.</p>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p class="testimonial-quote">I came in thinking action research was something academics did, not classroom teachers. By the time I submitted my proposal, I had a question I genuinely didn't know the answer to — and a plan to find out. That shift in how I see myself as a professional has been the most lasting thing.</p>
+        <div class="testimonial-meta">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-name">Mark T.</div>
+            <div class="testimonial-role">Secondary Science Teacher · Dubai, UAE</div>
+            <span class="testimonial-source">ITU M.Ed. Graduate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">What surprised me was how much my students noticed. I was collecting data on participation, but the real change was that they started asking better questions too — because I was modelling what it looks like to not know something and investigate it properly. The report almost wrote itself by the end.</p>
+        <div class="testimonial-meta">
+          <div class="testimonial-avatar">D</div>
+          <div>
+            <div class="testimonial-name">Dina M.</div>
+            <div class="testimonial-role">Foundation Phase Teacher · Cape Town, South Africa</div>
+            <span class="testimonial-source">ITU M.Ed. Graduate</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -768,7 +853,7 @@
     <a href="#" class="btn-white">Register for Level 1 — $100</a>
     <a href="#output" class="btn-outline-white">View Sample Research Report</a>
   </div>
-  <p class="final-cta-note"><strong>Cohort 1</strong> · India &amp; UAE &amp; KSA · Limited to 30 participants · Dates to be confirmed</p>
+  <p class="final-cta-note"><strong>Cohort 1</strong> · 10 &amp; 12 Jun 2026 · Online · Limited to 30 participants</p>
 </section>
 
 <!-- ══ FOOTER ══════════════════════════════════════════════════════════════════ -->
