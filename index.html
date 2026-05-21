@@ -190,11 +190,61 @@
     .lc-btn-solid { background: var(--red); color: var(--white); border: 1.5px solid var(--red); }
     .lc-btn-solid:hover { background: var(--red-dk); border-color: var(--red-dk); }
 
+    .lc-bundle {
+      margin-top: 0.8rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--border);
+    }
+    .lc-bundle-label {
+      font-size: 0.71rem; font-weight: 600; letter-spacing: 0.05em;
+      text-transform: uppercase; color: var(--text-3); margin-bottom: 0.5rem;
+    }
+    .lc-bundle-btn {
+      display: flex; align-items: center; justify-content: space-between;
+      width: 100%; padding: 0.52rem 0.85rem; border-radius: 5px;
+      font-size: 0.8rem; font-weight: 600; text-decoration: none;
+      border: 1.5px solid var(--border); color: var(--text-2); background: var(--bg);
+      margin-bottom: 0.4rem; transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .lc-bundle-btn:hover { border-color: var(--red); color: var(--red); background: var(--red-lt); }
+    .lc-bundle-btn:last-child { margin-bottom: 0; }
+    .lc-bundle-price { font-weight: 700; color: var(--red); font-size: 0.82rem; }
+
     .levels-note {
       margin-top: 1.4rem; font-size: 0.83rem; color: var(--text-3);
       text-align: center; padding-top: 1.4rem; border-top: 1px solid var(--border);
     }
     .levels-note strong { color: var(--red); }
+
+    /* Caveat box inside level cards */
+    .lc-caveat {
+      background: #fffbf0; border: 1px solid #f0d080;
+      border-radius: 5px; padding: 0.65rem 0.8rem;
+      font-size: 0.77rem; color: #7a5f00; line-height: 1.5;
+      margin-bottom: 1.2rem;
+    }
+    .lc-caveat strong { display: block; font-size: 0.78rem; margin-bottom: 2px; color: #5a4400; }
+
+    /* Cohort dates section */
+    .cohort-table { width: 100%; border-collapse: collapse; margin-top: 1.6rem; font-size: 0.87rem; }
+    .cohort-table th { background: var(--red); color: var(--white); font-weight: 600; padding: 0.65rem 1rem; text-align: left; font-size: 0.82rem; }
+    .cohort-table td { padding: 0.65rem 1rem; border-bottom: 1px solid var(--border); color: var(--text-2); }
+    .cohort-table tr:last-child td { border-bottom: none; }
+    .cohort-table tr:nth-child(even) td { background: var(--bg); }
+    .cohort-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 100px; }
+    .cohort-tag-open { background: #e6f7ed; color: #1a7f37; }
+    .cohort-tag-soon { background: #fff3cd; color: #856404; }
+    .spots { font-size: 0.8rem; color: var(--red); font-weight: 600; }
+
+    /* Referral code callout */
+    .referral-box {
+      background: var(--red-lt); border: 1px solid #f5c6d0;
+      border-radius: 8px; padding: 1.4rem 1.6rem; margin-top: 1.6rem;
+      display: flex; gap: 1.2rem; align-items: flex-start;
+    }
+    .referral-icon { font-size: 1.6rem; flex-shrink: 0; margin-top: 2px; }
+    .referral-text h4 { font-size: 0.95rem; font-weight: 700; color: var(--red); margin-bottom: 0.35rem; }
+    .referral-text p { font-size: 0.85rem; color: var(--text-2); line-height: 1.6; }
 
     /* ── PATHWAY / WHAT YOU'LL PRODUCE ── */
     .pathway-steps { margin: 2rem 0; display: flex; flex-direction: column; gap: 0; }
@@ -421,7 +471,7 @@
     <p class="sec-eyebrow">The Programme</p>
     <h2 class="sec-h2">Three levels. One progressive pathway.</h2>
     <p class="sec-lead" style="margin-bottom:0.6rem;">Each level is complete and valuable on its own. Together, they take you from curious practitioner to practitioner-researcher. Begin wherever your readiness sits.</p>
-    <p style="font-size:0.83rem;color:var(--text-3);margin-bottom:2rem;">Full pathway (Level 1 + 2 + 3) = <strong style="color:var(--red);">$1,300 total</strong> · Early bird bundle available · School group pricing available</p>
+    <p style="font-size:0.83rem;color:var(--text-3);margin-bottom:2rem;">Full pathway (Level 1 + 2 + 3) = <strong style="color:var(--red);">$1,150</strong> · L1+L2 bundle: $450 · Got a referral code? 10% off applies at checkout</p>
 
     <div class="levels-grid">
       <!-- L1 -->
@@ -442,7 +492,7 @@
             <li>Drafting your first research question</li>
             <li>Certificate of Participation</li>
           </ul>
-          <a href="#" class="lc-btn lc-btn-outline">Register for Level 1</a>
+          <a href="#" class="lc-btn lc-btn-outline">Register — Level 1 · $100</a>
         </div>
       </div>
 
@@ -455,7 +505,8 @@
         </div>
         <div class="lc-body">
           <div class="lc-price">$400</div>
-          <div class="lc-price-note">Level 1 recommended</div>
+          <div class="lc-price-note">Direct entry available · Level 1 recommended</div>
+          <div class="lc-caveat"><strong>Joining without Level 1?</strong> You'll arrive without a framed research question. You may need additional time in early modules to develop one. Your output will be stronger if you complete Level 1 first.</div>
           <div class="lc-outcome" style="border-color:rgba(118,1,36,0.3);">Produce a complete, reviewed research proposal — ready to take into the classroom.</div>
           <ul class="lc-list">
             <li>Refining your research problem and question</li>
@@ -465,7 +516,11 @@
             <li>Live proposal review with expert feedback</li>
             <li>Design &amp; Readiness Certificate</li>
           </ul>
-          <a href="#" class="lc-btn lc-btn-solid">Register for Level 2</a>
+          <a href="#" class="lc-btn lc-btn-solid">Register — Level 2 · $400</a>
+          <div class="lc-bundle">
+            <div class="lc-bundle-label">Or start from the beginning</div>
+            <a href="#" class="lc-bundle-btn">Level 1 + Level 2 <span class="lc-bundle-price">$450</span></a>
+          </div>
         </div>
       </div>
 
@@ -478,7 +533,8 @@
         </div>
         <div class="lc-body">
           <div class="lc-price">$800</div>
-          <div class="lc-price-note">Requires Level 2 certificate</div>
+          <div class="lc-price-note">Direct entry available · Level 2 strongly recommended</div>
+          <div class="lc-caveat"><strong>Joining without Level 2?</strong> Without a reviewed research proposal, you'll need to develop one before your research can be approved to proceed. This adds time and risk to your fellowship timeline. We strongly recommend completing Level 2 first.</div>
           <div class="lc-outcome">Implement research in your classroom and submit a publication-ready report with pre/post evidence of student impact.</div>
           <ul class="lc-list">
             <li>Full classroom intervention &amp; data collection</li>
@@ -488,8 +544,93 @@
             <li>Pre/post evidence of student impact</li>
             <li>ITU Action Research Fellowship Certificate</li>
           </ul>
-          <a href="#" class="lc-btn lc-btn-outline">Register for Level 3</a>
+          <a href="#" class="lc-btn lc-btn-outline">Register — Level 3 · $800</a>
+          <div class="lc-bundle">
+            <div class="lc-bundle-label">Or do the full pathway</div>
+            <a href="#" class="lc-bundle-btn">Level 1 + Level 2 + Level 3 <span class="lc-bundle-price">$1,150</span></a>
+          </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="sec-rule" />
+
+<!-- ══ COHORT DATES ══════════════════════════════════════════════════════════ -->
+<section class="page-section" style="background:var(--white);">
+  <div class="col">
+    <p class="sec-eyebrow">Cohort Calendar</p>
+    <h2 class="sec-h2">Choose your start date.</h2>
+    <p class="sec-lead">All cohorts are self-serve — register online, pay instantly, receive your confirmation and onboarding materials automatically. Spots are limited per cohort.</p>
+
+    <table class="cohort-table">
+      <thead>
+        <tr>
+          <th>Level</th>
+          <th>Cohort</th>
+          <th>Start Date</th>
+          <th>Format</th>
+          <th>Availability</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Level 1</strong> — Foundations Workshop</td>
+          <td>Cohort 1</td>
+          <td>15 June 2026</td>
+          <td>2 live sessions online</td>
+          <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">18 spots left</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 1</strong> — Foundations Workshop</td>
+          <td>Cohort 2</td>
+          <td>15 July 2026</td>
+          <td>2 live sessions online</td>
+          <td><span class="cohort-tag cohort-tag-open">Open</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 1</strong> — Foundations Workshop</td>
+          <td>Cohort 3</td>
+          <td>15 August 2026</td>
+          <td>2 live sessions online</td>
+          <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 2</strong> — Design &amp; Readiness Certificate</td>
+          <td>Cohort 1</td>
+          <td>15 June 2026</td>
+          <td>Self-paced + 5 hrs live</td>
+          <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">12 spots left</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 2</strong> — Design &amp; Readiness Certificate</td>
+          <td>Cohort 2</td>
+          <td>15 September 2026</td>
+          <td>Self-paced + 5 hrs live</td>
+          <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 3</strong> — Action Research Fellowship</td>
+          <td>Cohort 1</td>
+          <td>15 June 2026</td>
+          <td>6 months, mentored</td>
+          <td><span class="cohort-tag cohort-tag-open">Open</span> <span class="spots">8 spots left</span></td>
+        </tr>
+        <tr>
+          <td><strong>Level 3</strong> — Action Research Fellowship</td>
+          <td>Cohort 2</td>
+          <td>15 January 2027</td>
+          <td>6 months, mentored</td>
+          <td><span class="cohort-tag cohort-tag-soon">Opening soon</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="referral-box">
+      <div class="referral-icon">🔗</div>
+      <div class="referral-text">
+        <h4>Enrolling with colleagues? Use a referral code.</h4>
+        <p>Every teacher who registers receives a unique referral code in their confirmation email. Share it with colleagues — they get <strong>10% off</strong> their registration (up to $80). No minimum headcount. No invoicing. Register one at a time, at your own pace.</p>
       </div>
     </div>
   </div>
